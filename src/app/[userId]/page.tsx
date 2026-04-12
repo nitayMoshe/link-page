@@ -125,7 +125,7 @@ export default async function ProfilePage({ params }: Props) {
           <p>זו הצצה למי שאני</p>
           <p>אם סיקרנתי אותך</p>
           <p>ובא לך לראות עוד</p>
-          <p className="font-bold">אני נמצאת ב-</p>
+          <p className="font-bold">תמצאו אותי ב-</p>
         </div>
 
         {/* לוגו VME מהתיקייה שלך */}
