@@ -87,6 +87,13 @@ export default async function ProfilePage({ params }: Props) {
           מרגישים את ה VIBE?
         </h1>
 
+        {/* שם המשתמש */}
+        <div className="mb-4">
+          <p className="text-xl font-extrabold text-[#1B3B59]">
+            {`${userData.firstName || ""} ${userData.lastName || ""}`.trim() || "VME"}
+          </p>
+        </div>
+
         {/* --- אזור הוידאו --- */}
         <div className="relative w-full aspect-[9/16] bg-black rounded-[2rem] overflow-hidden shadow-lg mb-6 border-4 border-white">
           {userData.video?.playbackUrl ? (
@@ -125,7 +132,7 @@ export default async function ProfilePage({ params }: Props) {
           <p>זו הצצה למי שאני</p>
           <p>אם סיקרנתי אותך</p>
           <p>ובא לך לראות עוד</p>
-          <p className="font-bold">אני נמצאת ב-</p>
+          <p className="font-bold">תמצאו אותי ב-</p>
         </div>
 
         {/* לוגו VME מהתיקייה שלך */}
